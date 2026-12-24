@@ -1,0 +1,83 @@
+---
+title: 'The Backlog list...'
+description: 'The List...'
+pubDate: 'Dec 23 2026'
+heroImage: '../../assets/cat.gif'
+---
+
+-  Oneshot
+-  Hollow Knight
+-  Hollow Knight Silksong
+-  Persona 1
+-  Persona 2 1
+-  Persona 2 2
+-  Persona 3 FES
+-  Persona 4 G
+-  Persona 5 R
+-  Witcher 3
+-  Borderlands 1
+-  Borderlands 2
+-  Borderlands 3
+-  Borderlands 4
+-  Half life 1 (Black Mesa)
+-  Half life 2
+-  Half life 2 episode 1
+-  Half life 2 Episode 2
+-  Last Call BBS
+-  Molek-syntez
+-  Exapunks
+-  opus magnum + DLC
+-  SHENZHEN I/O
+-  TIS-100
+-  Infinifacotry
+-  Factorio + DLC
+-  Statisfactory + DLC
+-  Celeste 100%
+-  Portal 1
+-  Portal 2
+-  Sonic Adventure 1
+-  Sonic adventure 2
+-  Tom Clancy’s The Division
+-  Tom Clancy’s The Division 2
+-  Xcom 1
+-  Xcom 2
+-  Risk Of Rain Returns
+-  Terraria
+-  Lobotomy Corperation
+-  Library Of Ruina
+-  Fallout New Vagas
+-  Elder Scrolls 5 Skyrim
+-  Persona 5 Tactica
+-  Persona 5 Strikers
+-  Darkest Dungeon
+-  Darkest Dungeon 2
+-  Night In The Woods
+-  Elden Ring
+-  Dark Souls
+-  Dark Souls 2
+-  Dark Souls 3
+-  BloodBorne
+-  Peaks Of Yore
+-  Noita
+-  Little Witch In The Woods
+-  Easy Delivery Co.
+-  Stardew Valley (Year 3 Not Perfection)
+-  Inscyption
+-  Pony Island
+-  Pony Island 2
+-  Lil Gator Game
+-  Signalis
+-  Enter The Gungeon
+-  Enter The Gungeon 2
+-  Scarlet Nexus
+-  MoonLighter
+-  Moonlighter 2
+-  Little Rocket Lab
+-  A Hat In Time Deathwith/ 100%
+-  Ready Or Not
+-  Rain World
+-  Outer Wilds
+-  Outer Worlds
+-  Outer Worlds 2
+-  Teardown
+-  Baldur's Gate 3

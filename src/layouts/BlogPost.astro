@@ -15,10 +15,17 @@ const { title, description, pubDate, updatedDate, heroImage } = Astro.props;
 	<head>
 		<BaseHead title={title} description={description} />
 		<style>
+			article {
+				background-color: #1a1b1b;
+			}
+			body{ 
+				background: #121212;
+			}
 			main {
 				width: calc(100% - 2em);
 				max-width: 100%;
 				margin: 0;
+				
 			}
 			.hero-image {
 				width: 100%;
@@ -34,7 +41,7 @@ const { title, description, pubDate, updatedDate, heroImage } = Astro.props;
 				max-width: calc(100% - 2em);
 				margin: auto;
 				padding: 1em;
-				color: rgb(var(--gray-dark));
+				color: #e0e0e0;
 			}
 			.title {
 				margin-bottom: 1em;
@@ -44,10 +51,11 @@ const { title, description, pubDate, updatedDate, heroImage } = Astro.props;
 			}
 			.title h1 {
 				margin: 0 0 0.5em 0;
+				color: #e0e0e0;
 			}
 			.date {
 				margin-bottom: 0.5em;
-				color: rgb(var(--gray));
+				color: #e0e0e0;;
 			}
 			.last-updated-on {
 				font-style: italic;
